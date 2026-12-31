@@ -49,14 +49,6 @@ inline void solve() {
             break;
         }
     }
-    if (idx == -1) {
-        cout << n + 1 << " ";
-        for (int i = 1; i <= n; i++) {
-            cout << i << " ";
-        }
-        cout<<endl;
-        return;
-    }
     for(int i=1;i<=idx+1;i++){
         cout<<i<<" ";
     }
