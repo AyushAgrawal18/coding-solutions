@@ -66,7 +66,7 @@ So all possible answers are $(4 \to 1 \to 2 \to 3)$, $(1 \to 2 \to 3 \to 4)$, $(
 **Language:** C++  
 **Runtime:** 46 ms  
 **Memory:** 0 KB  
-**Submitted:** 2026-12-31T19:09:09.162Z  
+**Submitted:** 2026-12-31T19:09:51.762Z  
 
 ```cpp
 #include <bits/stdc++.h>
@@ -119,14 +119,6 @@ inline void solve() {
             idx=i;
             break;
         }
-    }
-    if (idx == -1) {
-        cout << n + 1 << " ";
-        for (int i = 1; i <= n; i++) {
-            cout << i << " ";
-        }
-        cout<<endl;
-        return;
     }
     for(int i=1;i<=idx+1;i++){
         cout<<i<<" ";
